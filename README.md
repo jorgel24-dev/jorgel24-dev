@@ -6,8 +6,8 @@
 
 <p align="center">
   <a href="https://jorgel24-dev.github.io" target="_blank">🌐 Portfolio</a> &nbsp;·&nbsp;
-  <a href="mailto:tucorreo@email.com">✉️ Contacto</a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/tu-perfil">💼 LinkedIn</a>
+  <a href="mailto:jorgeliebananavarro@gmail.com">✉️ Contacto</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/jorge-liébana-navarro-3b031a32a/">💼 LinkedIn</a>
 </p>
 
 ---
@@ -19,7 +19,7 @@ Desarrollador Full Stack con experiencia construyendo aplicaciones web y móvile
 - 🔭 Actualmente construyendo mi **portfolio web**
 - 🛠️ Stack principal: **Angular · Node.js · TypeScript · Flutter**
 - 🗄️ Bases de datos: **MongoDB · SQL**
-- 📍 Valladolid, España
+- 📍 Jaén, España
 
 ---
 
